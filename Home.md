@@ -1,0 +1,2 @@
+Welcome to the G00392239-Ionic-project wiki!
+This project is a valorant based wiki which shows the user different weapons, agents and maps for the popular game valorant the user can then choose what agent is their favourite and the app would be updated based on the current running version of the game if anything were to be added 
